@@ -1,0 +1,10 @@
+Summary Type,Name,Currency,Total Cost
+Provider,AWS,Not specified,480.0
+Provider,Azure,Not specified,410.0
+Service,EC2,Not specified,360.0
+Service,RDS,Not specified,70.0
+Service,S3,Not specified,50.0
+Service,SQL Database,Not specified,60.0
+Service,Storage,Not specified,40.0
+Service,Virtual Machines,Not specified,310.0
+Overall,All Providers,Not specified,890.0
